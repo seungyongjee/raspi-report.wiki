@@ -97,9 +97,9 @@ inject  -  rpi-dht22  -  debug
 
 rpi-dht22 노드를 더블 클릭하여
 
-Sensor model - DHT11
-Pin numbering - BCM GPIO
-Pin number - 4
+Sensor model - DHT11 ;
+Pin numbering - BCM GPIO ;
+Pin number - 4 ;
 
 변경한다.
 
