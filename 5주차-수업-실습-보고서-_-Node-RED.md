@@ -98,15 +98,21 @@ inject  -  rpi-dht22  -  debug
 rpi-dht22 노드를 더블 클릭하여
 
 Sensor model - DHT11
-Pin numbering - Physical pins (rev.2)
+Pin numbering - BCM GPIO
 Pin number - 4
 
 변경한다.
 
-
+(주의 : 항상 디버깅 전에 오른 상단에 "배포하기" 클릭 )
+ 
 <img width="548" alt="image" src="https://user-images.githubusercontent.com/101073781/197128184-a9e0a951-da23-4f11-ae95-0f96cefa52d7.png">
 
 
+inject의 실행 버튼을 눌러 온 습도 측정
+
+아래처럼 동작 확인
+
+<img width="424" alt="image" src="https://user-images.githubusercontent.com/101073781/197130602-268256cc-49c3-486a-9d19-44a656862942.png">
 
 
 
