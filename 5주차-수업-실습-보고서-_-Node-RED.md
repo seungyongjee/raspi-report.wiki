@@ -110,7 +110,7 @@ Pin number - 4
 
 inject의 실행 버튼을 눌러 온 습도 측정
 
-아래처럼 동작 확인
+아래처럼 디버그 창에 동작 확인
 
 <img width="431" alt="image" src="https://user-images.githubusercontent.com/101073781/197131050-8c1ed5c7-cf6d-4408-80fe-60587e1a3421.png">
 
