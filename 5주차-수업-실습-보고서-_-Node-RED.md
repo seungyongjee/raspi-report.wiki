@@ -86,6 +86,27 @@ IP링크 : 192.168.0.2
 ****
 
 
+step 5, 온 습도 측정
+
+해당 노드를 끌어와 아래처럼 연결
+
+inject  -  rpi-dht22  -  debug
+
+<img width="486" alt="image" src="https://user-images.githubusercontent.com/101073781/197127940-be0f712d-690f-4e34-bf40-b67921dec6ee.png">
+
+
+rpi-dht22 노드를 더블 클릭하여
+
+Sensor model - DHT11
+Pin numbering - Physical pins (rev.2)
+Pin number - 4
+
+변경한다.
+
+
+<img width="548" alt="image" src="https://user-images.githubusercontent.com/101073781/197128184-a9e0a951-da23-4f11-ae95-0f96cefa52d7.png">
+
+
 
 
 
