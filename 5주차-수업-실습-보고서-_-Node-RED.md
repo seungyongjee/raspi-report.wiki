@@ -20,12 +20,70 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 node-red 작성 후, 실행 => node-red 실행
 
+
 <img width="663" alt="image" src="https://user-images.githubusercontent.com/101073781/197122864-4bf65e8f-02f7-4e67-9090-b05e33cc7d25.png">
 
+
 실행 성공 하면 
+
 http://127.0.0.1:1880/ 주소를 라즈베리파이의 웹브라우저 주소창에 입력
 
+
 <img width="985" alt="image" src="https://user-images.githubusercontent.com/101073781/197123146-b59baf2a-eba8-4067-a544-eeb6fef3b5db.png">
+
+<img width="846" alt="image" src="https://user-images.githubusercontent.com/101073781/197123986-9dc66d81-96ad-45ca-aa23-593dcd6592dd.png">
+
+
+step 2, DHT11 node 설치
+
+
+node-red에서 온 습도를 측정하기 위한 node 설치
+
+아래 링크로 들어가서
+
+https://flows.nodered.org/node/node-red-contrib-dht-sensor
+
+
+아래 터미널에 작성하여 설치
+
+sudo npm install --unsafe-perm -g node-dht-sensor
+
+sudo npm install --unsafe-perm -g node-red-contrib-dht-sensor
+
+
+node red에 접속하여
+
+설치가능한 노드 -> dht 검색 -> node-red-contrib-dht-sensor 설치
+
+완료되면 노드가 추가된 것까지 확인
+(안될 경우, 재부팅을 해보기!)
+
+<img width="845" alt="image" src="https://user-images.githubusercontent.com/101073781/197124952-45abc36c-0d2d-4b3b-9f6e-d676ba63ff15.png">
+
+
+step 3, Node-RED 원격 접속
+
+라즈베리파이에서 Node-RED를 프로그래밍하면 많이 느리게 때문에
+원도우로 원격 접속 하여 프로그래밍 할 수 있다.
+
+라즈베리파이에서 Node-red에 접속 했던 주소 뒷 숫자와 라즈베리파이가 접속된 IP링크를 이용하여
+
+주소 : http://127.0.0.1:1880/ 
+IP링크 : 192.168.0.2
+
+원도우의 크롬에 http://192.168.0.2:1880/ 주소 입력
+
+<img width="916" alt="image" src="https://user-images.githubusercontent.com/101073781/197126777-3cea5124-f3a7-403d-ac1e-5af4fcb4746d.png">
+
+** 문제 발생 **
+
+작성자의 PC에서 접속이 불가 (windows11 사용)
+다른 PC에서는 가능 -> 컴퓨터의 보안으로 차단 된 것으로 생각
+
+설정에 방화벽 중 "공용네트워크" 방화벽 비활성화하여 해결
+(현재는 windows 업데이트로 위 방화벽 비활성화 없이 사용 가능) 
+
+****
 
 
 
