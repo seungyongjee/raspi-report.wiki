@@ -112,7 +112,7 @@ inject의 실행 버튼을 눌러 온 습도 측정
 
 아래처럼 디버그 창에 동작 확인
 
-(사진)
+<img width="373" alt="image" src="https://user-images.githubusercontent.com/101073781/198508705-8bcf6824-0f21-4df1-a5bd-2f14bc14022f.png">
 
 
 
