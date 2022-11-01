@@ -52,7 +52,8 @@ Label, Name = 습도
 Unit = % (단위)
 Range = 0 ~ 100 까지
 
-#4. 대시보드 출력
+# 4. 대시보드 출력
+
  - dashboard 그룹 지정
   => dashboard - +tab 추가 - +group 추가
 
