@@ -75,8 +75,8 @@ inject 버튼을 눌러 image에 사진 출력 확인
 
 ![image](https://user-images.githubusercontent.com/101073781/199250325-71e41129-9f58-4036-b5e2-46eec435a27e.png)
 
-- Group : [Tab 1] Group 1 설정
-(Size : 사이즈지정 가능)
+*  Group : [Tab 1] Group 1 설정
+* (Size : 사이즈 지정 가능)
 
 ### slider
 
