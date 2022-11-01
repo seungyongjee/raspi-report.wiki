@@ -23,7 +23,7 @@
 
 ![image](https://user-images.githubusercontent.com/101073781/199245974-cfd4936d-e28f-49c3-a828-97579aa91bfe.png)
 
-#3. 노드 배치
+# 3. 노드 배치
 
 - 아래 사진처럼 노드 배치
 
