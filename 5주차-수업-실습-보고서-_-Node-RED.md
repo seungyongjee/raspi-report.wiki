@@ -92,8 +92,6 @@ step 5, 온 습도 측정
 
 inject  -  rpi-dht22  -  debug
 
-<img width="285" alt="image" src="https://user-images.githubusercontent.com/101073781/199158714-6b205dc5-0cf2-4ecc-af95-30251f4e802d.png">
-
 
 rpi-dht22 노드를 더블 클릭하여
 
