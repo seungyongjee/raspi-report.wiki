@@ -22,8 +22,33 @@ inject - DHT11 - gauge
 ## DHT11 설정
 <img width="286" alt="image" src="https://user-images.githubusercontent.com/101073781/199156174-641726d6-bce1-4fba-aa2a-4c8ef507bf15.png">
 
-(지난  설정과 동일)
+(지난 5주차 설정과 동일)
+
+## gauge(온도) 설정
+
+<img width="282" alt="image" src="https://user-images.githubusercontent.com/101073781/199156434-86079dc0-0d8f-440e-8d94-e2e88eba047e.png">
+
+Label, Name = 온도
+Unit = °C (단위)
+Range = 0 ~ 50 까지
 
 
+## function, gauge(습도) 설정
 
+1. function 설정
+
+<img width="355" alt="image" src="https://user-images.githubusercontent.com/101073781/199156727-215ec3d0-eefe-47c6-8f64-85ae6e0cf7ec.png">
+
+`msg.payload = msg.humidity;
+return msg;`
+
+습도를 측정할 수 있도록 변경
+
+2. gauge(습도) 설정
+
+<img width="281" alt="image" src="https://user-images.githubusercontent.com/101073781/199156861-fbf3acb8-9f7c-4046-9888-013a850da3f3.png">
+
+Label, Name = 습도
+Unit = % (단위)
+Range = 0 ~ 100 까지
 
