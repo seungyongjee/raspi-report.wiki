@@ -95,6 +95,9 @@ inject  -  rpi-dht22  -  debug
 
 rpi-dht22 노드를 더블 클릭하여
 
+<img width="287" alt="image" src="https://user-images.githubusercontent.com/101073781/199159714-3f6f3fa7-266b-49fb-b378-bf91bf3685ac.png">
+
+
 Sensor model - DHT11 ;
 Pin numbering - BCM GPIO ;
 Pin number - 4 ;
