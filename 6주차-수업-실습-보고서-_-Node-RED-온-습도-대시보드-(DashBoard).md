@@ -52,3 +52,24 @@ Label, Name = 습도
 Unit = % (단위)
 Range = 0 ~ 100 까지
 
+#4. 대시보드 출력
+ - dashboard 그룹 지정
+  => dashboard - +tab 추가 - +group 추가
+
+<img width="189" alt="image" src="https://user-images.githubusercontent.com/101073781/199157264-c892673c-13e2-4602-8454-2cad09ddbdfc.png">
+
+
+ - "배포하기"를 하고 대시보드 실행
+<img width="179" alt="image" src="https://user-images.githubusercontent.com/101073781/199157493-cc317127-5937-4b82-9857-333bb0727c76.png">
+
+(아래 버튼 클릭)
+<img width="13" alt="image" src="https://user-images.githubusercontent.com/101073781/199157568-ab52a8c2-eb17-4462-9507-09b144fd5dd9.png">
+
+
+- 대시보드로 아래처럼 게이지 확인
+
+<img width="619" alt="image" src="https://user-images.githubusercontent.com/101073781/199157613-a541eaec-4628-4737-97bc-28163acf9775.png">
+
+
+
+
