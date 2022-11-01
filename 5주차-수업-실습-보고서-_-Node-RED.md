@@ -90,6 +90,9 @@ step 5, 온 습도 측정
 
 해당 노드를 끌어와 아래처럼 연결
 
+<img width="360" alt="image" src="https://user-images.githubusercontent.com/101073781/199159840-aa1d29d0-b7ca-4855-8421-41de247af535.png">
+
+
 inject  -  rpi-dht22  -  debug
 
 
