@@ -82,22 +82,22 @@ inject 버튼을 눌러 image에 사진 출력 확인
 
 ![image](https://user-images.githubusercontent.com/101073781/199250915-e433910a-d342-4a26-87b6-b4f044aab31c.png)
 
-Group : [Tab 1] Group 1
-Range : min 1 - max 10 - step 0.5 을 변경
+* Group : [Tab 1] Group 1
+* Range : min 1 - max 10 - step 0.5 을 변경
 
 ### text(dashboard)
 
 <img width="251" alt="image" src="https://user-images.githubusercontent.com/101073781/199251577-d52c9637-753b-46a2-a78f-e268a007b063.png">
 
-Group : [Tab 1] Group 1
-Label : Slider
-Layout : label value
+* Group : [Tab 1] Group 1
+* Label : Slider
+* Layout : label value
 
 # 5. 대시보드 출력
 
 <img width="385" alt="image" src="https://user-images.githubusercontent.com/101073781/199252034-d89953bd-7c68-4b4d-8176-466f7946cf4e.png">
 
-6주차떄, 대시보드 창으로 들어가서 카메라 출력 확인
+- 6주차때, 대시보드 창으로 들어가서 카메라 출력 확인
 
  
 <img width="622" alt="image" src="https://user-images.githubusercontent.com/101073781/199252260-d173e067-ac78-4b14-8a76-0a6645e82e3b.png">
