@@ -13,9 +13,9 @@
 
 - Node-RED를 실행하여 팔렛트 관리에서 아래 노드 설치
 
-`node-red-node-base64`
-`node-red-contrib-image-output`
-`node-red-contrib-usbcamera`
+* `node-red-node-base64`
+* `node-red-contrib-image-output`
+* `node-red-contrib-usbcamera`
 
 ![image](https://user-images.githubusercontent.com/101073781/199245923-435b13e5-f219-43d8-bc57-83e2aec4aef0.png)
 
