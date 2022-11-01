@@ -97,7 +97,7 @@ Layout : label value
 
 <img width="385" alt="image" src="https://user-images.githubusercontent.com/101073781/199252034-d89953bd-7c68-4b4d-8176-466f7946cf4e.png">
 
-6주차떄, 대시보드 창으로 들어가서 카메라 출력 학인
+6주차떄, 대시보드 창으로 들어가서 카메라 출력 확인
 
  
 <img width="622" alt="image" src="https://user-images.githubusercontent.com/101073781/199252260-d173e067-ac78-4b14-8a76-0a6645e82e3b.png">
