@@ -55,7 +55,8 @@ inject 버튼을 눌러 image에 사진 출력 확인
 
 ## 노드 배치
 
-<img width="366" alt="image" src="https://user-images.githubusercontent.com/101073781/199248469-2d2878ac-87f0-4294-83fa-c7bd5abc6597.png">
+<img width="408" alt="image" src="https://user-images.githubusercontent.com/101073781/199254407-45f5387a-68b0-41b3-955c-e2c8bc8c7399.png">
+
 
  * Base64 - template - template(dashboard)
  * slider - text(dashboard)
@@ -93,9 +94,10 @@ inject 버튼을 눌러 image에 사진 출력 확인
 * Label : Slider
 * Layout : label value
 
-# 5. 대시보드 출력
+## 대시보드 실행
 
-<img width="385" alt="image" src="https://user-images.githubusercontent.com/101073781/199252034-d89953bd-7c68-4b4d-8176-466f7946cf4e.png">
+<img width="406" alt="image" src="https://user-images.githubusercontent.com/101073781/199254467-736c85f9-b5c6-46cc-bb74-b393073215ff.png">
+
 
 - 6주차때, 대시보드 창으로 들어가서 카메라 출력 확인
 
