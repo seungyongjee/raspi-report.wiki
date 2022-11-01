@@ -42,7 +42,7 @@ inject - dht11 - usbcarmera - image
 
 ![image](https://user-images.githubusercontent.com/101073781/199247327-7e62d2a7-82cd-4c95-a4cd-7ff11c9fd91b.png)
 
-file Mode = Buffer
+file Mode : Buffer
 
 ### 이미지 출력 테스트 
 
