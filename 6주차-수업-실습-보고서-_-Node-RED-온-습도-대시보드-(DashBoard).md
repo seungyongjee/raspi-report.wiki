@@ -62,8 +62,7 @@ Range = 0 ~ 100 까지
  - "배포하기"를 하고 대시보드 실행
 <img width="179" alt="image" src="https://user-images.githubusercontent.com/101073781/199157493-cc317127-5937-4b82-9857-333bb0727c76.png">
 
-(아래 버튼 클릭)
-<img width="13" alt="image" src="https://user-images.githubusercontent.com/101073781/199157568-ab52a8c2-eb17-4462-9507-09b144fd5dd9.png">
+(<img width="13" alt="image" src="https://user-images.githubusercontent.com/101073781/199157568-ab52a8c2-eb17-4462-9507-09b144fd5dd9.png">버튼 클릭)
 
 
 - 대시보드로 아래처럼 게이지 확인
