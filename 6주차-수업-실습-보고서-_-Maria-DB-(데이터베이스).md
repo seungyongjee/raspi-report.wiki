@@ -103,10 +103,12 @@ inject - dht11 - function - mysql
 
 지정된 시간간격 : 3초
 
+
 2. dht11
 
 (5주차와 동일)
  
+
 3. function
 
 아래 코드 입력
