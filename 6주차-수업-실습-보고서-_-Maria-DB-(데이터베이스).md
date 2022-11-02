@@ -97,19 +97,19 @@ inject - dht11 - function - mysql
 
 ### 노드 설정 변경
 
-* 1. inject
+* inject
 
 <img width="269" alt="image" src="https://user-images.githubusercontent.com/101073781/199388920-cc4b94a6-fd92-491c-a0f2-8049e96d6784.png">
 
 지정된 시간간격 : 3초
 
 
-* 2. dht11
+* dht11
 
 (5주차와 동일)
  
 
-* 3. function
+* function
 
 아래 코드 입력
 
@@ -131,7 +131,7 @@ inject - dht11 - function - mysql
 <img width="323" alt="image" src="https://user-images.githubusercontent.com/101073781/199389380-b8c6398e-eaa5-416d-b856-5042dfdeaaf1.png">
 
 
-4. mysql
+* mysql
 
 * Database 옆의 <img width="20" alt="image" src="https://user-images.githubusercontent.com/101073781/199389839-cea5b38d-c524-40b7-95ec-2a1b12ff7ffc.png">버튼을 눌러서  
 
