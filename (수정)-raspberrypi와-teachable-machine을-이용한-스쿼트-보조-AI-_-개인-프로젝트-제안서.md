@@ -16,6 +16,9 @@
 * 모델을 라즈베리파이에 tensorFlow lite로 실행 시켜서 기능 수행
 * 라즈베리파이와 카메라를 연결하여 사용자의 전신을 찰영
 
+![image](https://user-images.githubusercontent.com/101073781/201934605-d1e075f7-94c4-4109-9824-a660b680fa65.png)
+
+
 ## 기능
 
 카메라로 사용자의 몸을 찰영하여
@@ -27,4 +30,5 @@ count + 1 함께 음성으로 동작 완료를 비프음(beep)으로 알려준�
 혹시, 허리가 굽었거나 상체가 덜 내려간 상태에서 올라갔을 때 등의
 잘못된 자세가 있을 때, 음성을 통해 알려준다.
 
-![image](https://user-images.githubusercontent.com/101073781/201934605-d1e075f7-94c4-4109-9824-a660b680fa65.png)
+![image](https://user-images.githubusercontent.com/101073781/201938742-74169d61-0855-45a5-ba64-d9e857ebd7aa.png)
+
