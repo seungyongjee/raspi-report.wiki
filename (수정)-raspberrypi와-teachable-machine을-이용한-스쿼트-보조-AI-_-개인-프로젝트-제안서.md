@@ -32,3 +32,4 @@ count + 1 함께 음성으로 동작 완료를 비프음(beep)으로 알려준�
 
 ![image](https://user-images.githubusercontent.com/101073781/201938742-74169d61-0855-45a5-ba64-d9e857ebd7aa.png)
 
+**참고(youtube_JoCoding)**
