@@ -3,6 +3,7 @@
 * 2. 동작에 따라 실행할 mp3파일 만들기
 * 3. 서비스를 제공할 웹사이트 제작
 * 4. 오류 수정 
+* 5. raspberry pi에 실행하는지 확인
 
 # 1. teachablemachine을 이용하여 모델 만들기
 ## teachablemachine에 접속
@@ -19,11 +20,29 @@
 - bent (잘못된 자세)
 
 * 웹캠으로 해당 자세(포즈)를 조금씩 움직여가며 촬영합니다.
-* 오른쪽 창에 [모델 학습시키기]를 눌러 촬영한 사진 학습시키기
+* 오른쪽 창에 [모델 학습시키기]를 눌러 촬영한 사진 학습시키기.
 (시간이 좀 걸립니다.)
-
+* 학습이 완료되면 미리보기를 통해 잘 출력되는지 확인하고 [모델 내보내기]를 누릅니다.
 
 <img width="1259" alt="image" src="https://user-images.githubusercontent.com/101073781/206111575-f4eac2d6-882b-4e12-b93e-4431cc5b9588.png">
+
+* Tenserflow.js - 다운로드 로 모델을 다운받습니다.
+
+<img width="568" alt="image" src="https://user-images.githubusercontent.com/101073781/206692785-75fac124-f4b4-455b-9a12-31ab22ff7c78.png">
+
+* 다운로드한 파일을 압축을 풀고
+* my_model 파일을 만들어 넣어 줍니다. (이유는 뒤에서 설명)
+
+<img width="538" alt="image" src="https://user-images.githubusercontent.com/101073781/206693340-c49b84f3-c0e0-49ce-99ad-40d615253db7.png">
+
+* 웹서비스를 만들어야 하므로 HTML파일을 만들어야 합니다.
+* 자주 사용하는 vscode를 실행하여 새 파일 'index.html'을 만들어 줍니다.
+* 코드창에  ! , enter 를 입력하여 기본 HTML 창을 열고
+* 위 모델 다운로드 아래에 있는 예시 코드를 복사하여 <body> 칸에 붙여넣습니다.
+
+<img width="704" alt="image" src="https://user-images.githubusercontent.com/101073781/206694660-e09d4635-81b3-419a-ab78-2da26b4234b3.png">
+
+
 
 
 <img width="1261" alt="image" src="https://user-images.githubusercontent.com/101073781/206638435-0a3a7abb-218b-4ab3-abc3-12ff50990369.png">
