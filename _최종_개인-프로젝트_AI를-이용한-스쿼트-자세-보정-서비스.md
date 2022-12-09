@@ -42,8 +42,20 @@
 
 <img width="704" alt="image" src="https://user-images.githubusercontent.com/101073781/206694660-e09d4635-81b3-419a-ab78-2da26b4234b3.png">
 
+<img width="718" alt="image" src="https://user-images.githubusercontent.com/101073781/206695397-d3ee2b7f-3878-42a6-8202-0e216581d010.png">
 
+(모델들을 "./my_model/" 파일에서 불러들이는 코드이므로 같은 명의 파일을 생성한 것입니다.)
+<img width="595" alt="image" src="https://user-images.githubusercontent.com/101073781/206695837-5eea274d-e0fb-4846-b953-0ed24020e309.png">
 
+# 2. 동작에 따라 실행할 mp3 파일 만들기
+* 서비스에 들어갈 음성(mp3)파일을 생성하기 위해 
+* naver CLOVA volce를 이용 ( https://clova.ai/voice )
+
+<img width="997" alt="image" src="https://user-images.githubusercontent.com/101073781/206696428-160a93e1-b204-4c10-af27-3345a929e2c0.png">
+
+* 네이버에 로그인하고 들어가 새 프로젝트를 만들면 아래 창이 나옵니다.
 
 <img width="1261" alt="image" src="https://user-images.githubusercontent.com/101073781/206638435-0a3a7abb-218b-4ab3-abc3-12ff50990369.png">
+
+
 
