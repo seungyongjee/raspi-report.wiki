@@ -1,6 +1,6 @@
 ### 과정
 * 1. teachablemachine을 이용하여 모델 만들기
-* 2. 동작에 따라 실행할 mp3파일 만들기
+* 2. 동작에 따라 실행할 mp3 파일 만들기
 * 3. 서비스를 제공할 웹사이트 제작
 * 4. 오류 수정 
 * 5. raspberry pi에 실행하는지 확인
@@ -57,5 +57,24 @@
 
 <img width="1261" alt="image" src="https://user-images.githubusercontent.com/101073781/206638435-0a3a7abb-218b-4ab3-abc3-12ff50990369.png">
 
+* 더빙 추가로 음성을 선택할 수 있으며 [전체 보이스]에서 더 많은 음성을 선택 가능
 
+<img width="402" alt="image" src="https://user-images.githubusercontent.com/101073781/206696892-3652d43b-595f-415f-8526-a7a581b9fd5a.png">
+
+* 아래 칸에 원하는 음성의 대사를 입력하고 더빙을 추가한다.
+(미리 듣기로 들어볼 수 있습니다.)
+* 음성 확인 후, [다운로드]로 mp3파일로 저장합니다.
+* 1 ~ 10 까지 음성을 저장하고 
+* 자세가 틀렸을 때 나오는 음성(다시)을 저장한다.
+
+<img width="398" alt="image" src="https://user-images.githubusercontent.com/101073781/206697198-49cc8d66-4127-4f30-b993-3b8562e57a91.png">
+
+* 저장한 mp3 파일들의 이름을 해당 번호로 바꾸고
+* my_model 폴더와 index.html 파일과 mp3 파일을 모두 한 폴더에 담는다. 
+
+
+<img width="534" alt="image" src="https://user-images.githubusercontent.com/101073781/206698295-2d3d91c0-3b64-46a2-917c-16d1526edf42.png">
+
+# 3. 서비스를 제공할 웹사이트 제작
+(진행중)
 
