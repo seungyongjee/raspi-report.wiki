@@ -97,4 +97,37 @@ https://app.netlify.com/
 
 <img width="1212" alt="image" src="https://user-images.githubusercontent.com/101073781/209062715-b9fb87ff-390c-46c3-9e43-48aad8a3a344.png">
 
-* Deploys가 완료되면 웹사이트 주소가 완성되는데 
+* Deploys가 완료되면 웹사이트 주소가 생성되어 아래 주소로 들어가서 잘 실행하는지 테스트해봅니다.
+https://squat-pose-model.netlify.app/
+
+ 
+<img width="620" alt="image" src="https://user-images.githubusercontent.com/101073781/209065437-788a748d-2810-4aa8-84f6-582e182b0b71.png">
+
+* 잘 작동합니다.
+
+## 기능
+
+* 
+
+`if(prediction[0].probability.toFixed(2) > 0.90)
+        {
+            if(status == "squat"){
+                count++;
+                var audio = new Audio(count%10 + '.mp3');
+                audio.load();
+                audio.play();
+                
+            }
+            status = "stand";
+        } else if(prediction[1].probability.toFixed(2) == 1.00)
+        {
+            status = "squat";
+        } else if(prediction[2].probability.toFixed(2) == 1.00)
+        {
+            if(status == "squat" || status == "stand"){
+                var audio = new Audio('again.mp3');
+                audio.load();
+                audio.play();
+            }
+            status = "bent";
+        }`
