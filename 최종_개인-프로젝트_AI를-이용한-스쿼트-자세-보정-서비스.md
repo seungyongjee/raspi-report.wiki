@@ -76,7 +76,16 @@
 <img width="534" alt="image" src="https://user-images.githubusercontent.com/101073781/206698295-2d3d91c0-3b64-46a2-917c-16d1526edf42.png">
 
 # 3. 서비스를 제공할 웹사이트 제작
-(진행중)
+
+* 먼저 우리가 만든 모델이 잘 작동하는지 확인하기 위해 index.html 파일을 실행하면 실행되지 않습니다.
+* 확인을 위해 F12를 눌러 콘솔창을 확인하게 되면 에러를 볼 수 있는데 
+* 에러의 내용은 쉽게 말해  URL이 HTTP, HTTPS 형식으로 되어야 읽을수 있다는 오류가 있어서 해결하기 위해서 파일을 인터넷에 올려 
+사이트로 만들겠습니다.  
+ 
+<img width="811" alt="image" src="https://user-images.githubusercontent.com/101073781/209063217-248d7d20-3e38-4352-b168-942365cb5e8f.png">
+
+
+https://app.netlify.com/
 <img width="872" alt="image" src="https://user-images.githubusercontent.com/101073781/209062553-39c65dd0-901f-4d62-86bf-a18320008a76.png">
 
 <img width="1212" alt="image" src="https://user-images.githubusercontent.com/101073781/209062715-b9fb87ff-390c-46c3-9e43-48aad8a3a344.png">
