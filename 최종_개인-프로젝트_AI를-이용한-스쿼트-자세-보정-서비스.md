@@ -84,8 +84,17 @@
  
 <img width="811" alt="image" src="https://user-images.githubusercontent.com/101073781/209063217-248d7d20-3e38-4352-b168-942365cb5e8f.png">
 
+## netlify.com 가입하기
+
+인터넷에 공개하기 위한 서버는 많이 있지만 저는 그 중 netlify.com를 이용하겠습니다.
 
 https://app.netlify.com/
+
 <img width="872" alt="image" src="https://user-images.githubusercontent.com/101073781/209062553-39c65dd0-901f-4d62-86bf-a18320008a76.png">
 
+* netlify.com에 접속, 가입 후에 Deploys에 들어가서
+* 우리가 만든 my_model 폴더와 index.html 파일과 mp3 파일을 담은 폴더를 아래 사진처럼 끌어 당겨서 넣어줍니다.
+
 <img width="1212" alt="image" src="https://user-images.githubusercontent.com/101073781/209062715-b9fb87ff-390c-46c3-9e43-48aad8a3a344.png">
+
+* Deploys가 완료되면 웹사이트 주소가 완성되는데 
