@@ -110,7 +110,7 @@ https://squat-pose-model.netlify.app/
 
 * index.html을 vsCode로 실행하고 예제코드 중에 predict() 함수에 아래 코드를 입력합니다. 
 
-`if(prediction[0].probability.toFixed(2) > 0.90)
+if(prediction[0].probability.toFixed(2) > 0.90)
         {
             if(status == "squat"){
                 count++;
@@ -130,7 +130,7 @@ https://squat-pose-model.netlify.app/
                 audio.play();
             }
             status = "bent";
-        }`
+        }
 
 * 위 코드를 간단히 설명하면 webcam과 predict() 함수는 loop 함수를 통해 계속 실행하여 새로 고침되는데
 * predict() 함수가 실행될 마다 함수 밖에 작성한 두 변수를 상태에 따라 바꾸어주고
