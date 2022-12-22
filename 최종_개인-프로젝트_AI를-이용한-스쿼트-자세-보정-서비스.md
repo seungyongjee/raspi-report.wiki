@@ -64,7 +64,7 @@
 * 아래 칸에 원하는 음성의 대사를 입력하고 더빙을 추가한다.
 (미리 듣기로 들어볼 수 있습니다.)
 * 음성 확인 후, [다운로드]로 mp3파일로 저장합니다.
-* 1 ~ 10 까지 음성을 저장하고 
+* 1 ~ 10 까지 음성을 저장하고 ("10"파일은 이름을 "0"으로 작성)
 * 자세가 틀렸을 때 나오는 음성(다시)을 저장한다.
 
 <img width="398" alt="image" src="https://user-images.githubusercontent.com/101073781/206697198-49cc8d66-4127-4f30-b993-3b8562e57a91.png">
@@ -106,8 +106,9 @@ https://squat-pose-model.netlify.app/
 * 잘 작동합니다.
 
 ## 기능
+* 서비스의 주 목적은 스쿼트 자세 교정과 갯수를 음성으로 세어 주는 것입니다.  
 
-* 
+* index.html을 vsCode로 실행하고 예제코드 중에 predict() 함수에 아래 코드를 입력합니다. 
 
 `if(prediction[0].probability.toFixed(2) > 0.90)
         {
@@ -116,7 +117,6 @@ https://squat-pose-model.netlify.app/
                 var audio = new Audio(count%10 + '.mp3');
                 audio.load();
                 audio.play();
-                
             }
             status = "stand";
         } else if(prediction[1].probability.toFixed(2) == 1.00)
@@ -131,3 +131,22 @@ https://squat-pose-model.netlify.app/
             }
             status = "bent";
         }`
+
+* 위 코드를 간단히 설명하면 webcam과 predict() 함수는 loop 함수를 통해 계속 실행하여 새로 고침되는데
+* predict() 함수가 실행될 마다 함수 밖에 작성한 두 변수를 상태에 따라 바꾸어주고
+`var status = "stand";
+    var count = 0;`
+*  status가 "squat"일때, count를 1 올려주고 count에 맞는 음성을 실행합니다.
+*  status가 "stand"나 "squat"일때, "bent"로 바뀔때, 'again.mp3' 파일이 실행되게 됩니다.
+
+* 수정한 파일을 다시 netlify.com에 Deploys하고 실행합니다.
+
+# 5. raspberry pi에 실행하는지 확인
+
+* raspberry pi에 카메라를 연결하고 브라우저에 사이트 주소(https://squat-pose-model.netlify.app/)로 들어가서
+* 동작되는지 확인합니다.
+
+<img width="958" alt="image" src="https://user-images.githubusercontent.com/101073781/209069138-db31e8fa-865c-4ab2-b243-b6fea6f6dbdf.png">
+
+
+* (동작은 잘 되지만 반응속도가 약간 느립니다.)
