@@ -152,3 +152,10 @@ https://squat-pose-model.netlify.app/
 
 
 * (동작은 잘 되지만 반응속도가 약간 느립니다.)
+
+
+
+
+
+
+
